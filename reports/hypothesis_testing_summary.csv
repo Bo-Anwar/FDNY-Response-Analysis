@@ -1,0 +1,4 @@
+Hypothesis,Statistical Test,P-Value,Decision
+Borough Differences,Kruskal-Wallis,0.0,Reject the null hypothesis
+Fire Classification,Welch T-Test,0.0,Reject the null hypothesis
+Time of Day,Welch T-Test,3.2926026322901916e-240,Reject the null hypothesis

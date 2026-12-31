@@ -1,0 +1,41 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained machine learning models
+models/*
+!models/.gitkeep
+
+# Notebook HTML exports
+reports/*.html
+
+# Individual incident-level reports
+reports/*_predictions.csv
+reports/inconsistent_timestamps.csv
+
+# Environment variables and credentials
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
