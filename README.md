@@ -389,3 +389,8 @@ licensed under the [MIT License](LICENSE).
 The NYC Open Data source dataset remains subject to its own applicable
 terms. The MIT License does not grant ownership of or independently
 license the source dataset.
+
+## Research Presentation
+
+- [PowerPoint Presentation](presentation/FDNY_Research_Presentation.pptx)
+- [PDF Presentation](presentation/FDNY_Research_Presentation.pdf)
